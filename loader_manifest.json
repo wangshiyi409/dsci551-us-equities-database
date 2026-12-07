@@ -1,0 +1,13 @@
+{
+  "version": "master-loader-v1.1",
+  "securities": 5083,
+  "issuer_ciks": 5061,
+  "universe_sha256": "e7672442ccdd93a2f40a61bab093abde7fb7d918671302fd348bb46031e1881d",
+  "original_v1_sha256": "1edacbc015c175c87346ea9bc8d10af260b3d82e7623d81e219d3f07d11121b5",
+  "correction": {
+    "symbol": "HAVAR",
+    "action": "exclude",
+    "reason": "Rights, each whole right to acquire one-tenth of one Class A ordinary share",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/2042460/000121390026104691/ea0304769-8k425_harvard.htm"
+  }
+}
