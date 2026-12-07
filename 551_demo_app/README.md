@@ -4,7 +4,7 @@ This application runs Q1, Q2 and Q4 against your existing MySQL database. It doe
 
 ## Windows setup
 
-Extract this folder to `F:\DSCI551 Project\551_demo_app`. Keep MySQL running. In PowerShell:
+Start MySQL, then open PowerShell in the repository root and run the following commands. Keep MySQL running. In PowerShell:
 
 ```powershell
 cd 551_demo_app
