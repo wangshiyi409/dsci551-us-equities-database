@@ -1,0 +1,1 @@
+# dsci551-us-equities-database
